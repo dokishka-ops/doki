@@ -53,3 +53,33 @@ function setLanguage(language) {
 buttons.forEach((button) => {
   button.addEventListener("click", () => setLanguage(button.dataset.lang));
 });
+
+const siteTimeZone = "Asia/Tokyo";
+const lastUpdatedChangeAt = Date.parse("2027-01-01T00:00:00+09:00");
+
+function getSiteDates(now = new Date()) {
+  return {
+    year: new Intl.DateTimeFormat("en", {
+      timeZone: siteTimeZone,
+      year: "numeric"
+    }).format(now),
+    lastUpdated: now.getTime() >= lastUpdatedChangeAt
+      ? "LAST UPDATED / 2027.01.01"
+      : "LAST UPDATED / 2026.10.02"
+  };
+}
+
+function refreshSiteDates() {
+  const dates = getSiteDates();
+  document.querySelector("[data-copyright-year]").textContent = dates.year;
+  Object.values(translations).forEach((copy) => {
+    copy.lastUpdated = dates.lastUpdated;
+  });
+  document.querySelectorAll('[data-i18n="lastUpdated"]').forEach((node) => {
+    node.textContent = dates.lastUpdated;
+  });
+}
+
+refreshSiteDates();
+setInterval(refreshSiteDates, 1000);
+document.addEventListener("visibilitychange", refreshSiteDates);
