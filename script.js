@@ -19,7 +19,7 @@ const translations = {
     displayName: "Ushimitsu Doki",
     reading: "",
     avatarBubble: "I fell into Yuri!!! on ICE after the July 2026 marathon stream!",
-    lead: "Viktuuri only — strictly top Viktor / bottom Yuuri, no switching! 💙💜<br>I draw Viktuuri fan art. I quietly curate my own feed to avoid switching and other things I’m not comfortable with.",
+    lead: "Viktuuri only — strictly top Viktor / bottom Yuuri, no switching! 💙💜",
     contactNote: "♥I can read English, but I use a translator when replying. Feel free to comment in any language! I love connecting with people from around the world 💕<span class=\"note-rule\" aria-hidden=\"true\"></span>♥Your messages on X and pixiv always make me happy! I usually reply to all of them, but occasionally I miss one—please forgive me if that happens…🙏<span class=\"note-rule\" aria-hidden=\"true\"></span>♥I’m sorry, but I don’t accept illustration or comic requests, as they put pressure on me when creating.<span class=\"note-rule\" aria-hidden=\"true\"></span>♥If you need to reach me for anything else, feel free to DM me on X.",
     aboutLabel: "ABOUT ME",
     bio: "",
