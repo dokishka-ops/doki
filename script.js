@@ -20,7 +20,7 @@ const translations = {
     reading: "",
     avatarBubble: "I fell into Yuri!!! on ICE after the July 2026 marathon stream!",
     lead: "Viktuuri only — strictly top Viktor / bottom Yuuri, no switching! 💙💜",
-    contactNote: "♥I can read English, but I use a translator when replying. Feel free to comment in any language! I love connecting with people from around the world 💕<span class=\"note-rule\" aria-hidden=\"true\"></span>♥I’m sorry, but I don’t accept illustration or comic requests, as they put pressure on me when creating.<span class=\"note-rule\" aria-hidden=\"true\"></span>♥If you need to reach me for anything else, feel free to DM me on X.",
+    contactNote: "♥I’m sorry, but I don’t accept illustration or comic requests, as they put pressure on me when creating.<span class=\"note-rule\" aria-hidden=\"true\"></span>♥If you need to reach me for anything else, feel free to DM me on X.<span class=\"note-rule\" aria-hidden=\"true\"></span>♥I can read English, but I use a translator when replying. Feel free to comment in any language! I love connecting with people from around the world 💕",
     aboutLabel: "ABOUT ME",
     bio: "",
     linkTitle: "X / @dokishka",
