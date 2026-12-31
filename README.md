@@ -13,3 +13,12 @@ Xのbioに載せるための、1ページ構成のレスポンシブな自己紹
 ## Vercelへ公開する場合
 
 このフォルダをGitHubリポジトリに置き、VercelでそのリポジトリをImportします。Framework Presetは「Other」、Build Commandは空欄、Output Directoryは `.` のままで公開できます。
+
+## 日英の文章更新ルール
+
+- 日本語の内容を基準に、変更時は対応する英語も同時に翻訳・更新する。
+- 英語だけの交流案内（英語は読めるが返信は翻訳を使う、どの言語のコメントも歓迎）は補足として保持する。
+- 英語の創作傾向の冒頭は次の文を一字も変更しない：
+  Viktuuri only — strictly top Viktor / bottom Yuuri, no switching! 💙💜
+- 日本語もヴィクトル攻め・勇利受け固定、スイッチ・リバ不可を明記する。
+- 日本語は index.html の初期表示と script.js の ja の両方を揃える。
